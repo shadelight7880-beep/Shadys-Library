@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shady's Library Hub - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<div class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="products.html">Products</a>
+  <a href="contact.html">Contact</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+</div>
+
+
+
+
+<body>
+
+  
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Shady's Library</h1>
+      <p>Your online gateway to learning, books and digital knowledge.</p>
+      <a href="products.html" class="btn">Explore Books</a>
+    </div>
+  </header>
+
+  <!-- FEATURES SECTION -->
+  <section class="features">
+    <h2>Why Choose Shady's Library?</h2>
+
+    <div class="feature-grid">
+
+      <div class="feature-card">
+        <img src="images/reading.jpg" alt="Reading" />
+        <h3>Extensive Collection</h3>
+        <p>We provide free access to textbooks, research materials and the most reliable digital learning resources for all ages.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="images/students.jpg" alt="Students" />
+        <h3>Modern Digital Learning</h3>
+        <p>Our platform blends textbooks with online tools to enhance studying and support personal growth.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="images/library.jpg" alt="Library" />
+        <h3>Easy to Navigate</h3>
+        <p>Search, download or read online — our interface makes accessing educational content simple.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <h2>Start Your Learning Journey Today</h2>
+    <p>With this educational library, you can discover new materials anytime, anywhere.</p>
+    <a href="services.html" class="btn-secondary">See Our Services</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 EduLibrary Hub. All Rights Reserved.</p>
+  </footer>
+
+  <!-- NAVBAR SCRIPT -->
+  <script>
+    function toggleNav() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+</body>
+</html>

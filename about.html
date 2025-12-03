@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Online Library</title>
+    <style>
+  <link rel="stylesheet" href="css/style.css">
+
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+  <div class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="products.html">Products</a>
+  <a href="contact.html">Contact</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+        body {
+            background-color: #f5f6fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .container img {
+            flex: 1 1 400px;
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .content {
+            flex: 1 1 500px;
+        }
+
+        .content h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #4a90e2;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f0f0f0;
+            color: #555;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .content {
+                flex: 1 1 100%;
+            }
+
+            .container img {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About Our Online Library</h1>
+        <p>Connecting readers to knowledge, anytime, anywhere.</p>
+    </header>
+
+    <div class="container">
+        <img src="library-image.jpg" alt="Library Image">
+        <div class="content">
+            <h2>Our Mission</h2>
+            <p>We aim to provide easy access to thousands of books across multiple genres and fields. Our library is designed for readers, students, and researchers to find the knowledge they need without limitations.</p>
+            <p>Whether it’s classic literature, modern novels, or academic research, our platform ensures a seamless experience with a modern interface and intuitive navigation.</p>
+            <p>We believe in empowering people through education and reading. Every book on our platform is curated to ensure quality, relevance, and accessibility.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Online Library. All rights reserved.
+    </footer>
+</body>
+</html>
+
+

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Online Library</title>
+    <style>
+  <link rel="stylesheet" href="css/style.css">
+<div class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="products.html">Products</a>
+  <a href="contact.html">Contact</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f6fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+        }
+
+        .service-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: #4a90e2;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 1em;
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f0f0f0;
+            color: #555;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Services</h1>
+        <p>Discover what makes our online library the best choice for readers and learners.</p>
+    </header>
+
+    <div class="services-container">
+        <div class="service-card">
+            <img src="icon-books.png" alt="E-Books">
+            <h3>E-Book Collection</h3>
+            <p>Access thousands of e-books from classic literature to modern novels, all in one place.</p>
+        </div>
+        <div class="service-card">
+            <img src="icon-research.png" alt="Research">
+            <h3>Research Resources</h3>
+            <p>Find academic papers, journals, and research material to support your studies.</p>
+        </div>
+        <div class="service-card">
+            <img src="icon-audio.png" alt="Audiobooks">
+            <h3>Audiobooks</h3>
+            <p>Listen to your favorite books on the go with our high-quality audiobook collection.</p>
+        </div>
+        <div class="service-card">
+            <img src="icon-support.png" alt="Support">
+            <h3>24/7 Support</h3>
+            <p>Our team is always ready to help you with any issues or guidance in navigating the library.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Online Library. All rights reserved.
+    </footer>
+</body>
+</html>
